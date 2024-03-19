@@ -12,8 +12,8 @@ Good converters are for types that are ideally immutable or at least
 thread-safe. If that is not the case this should be explicitly mentioned.
 
 
-MessagDigest
-------------
+MessageDigest
+-------------
 
 Coat versions up to release 1.0.1 included a converter for
 [MessageDigest](https://docs.oracle.com/en%2Fjava%2Fjavase%2F11%2Fdocs%2Fapi%2F%2F/java.base/java/security/MessageDigest.html).
